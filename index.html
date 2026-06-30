@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-C2RH5MQ0RM"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-C2RH5MQ0RM');
+</script>
+<meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ===================== SEO META TAGS ===================== -->
+  <title>Nancy's Café | Specialty Coffee Shop in Chandigarh, India</title>
+  <meta name="description" content="Nancy's Café is Chandigarh's favorite specialty coffee shop. Hand-roasted single-origin beans, cozy atmosphere, and Indian snacks served fresh daily. Visit us on Sector 17." />
+  <meta name="keywords" content="coffee shop Chandigarh, specialty coffee Chandigarh, best coffee Chandigarh, cafe Sector 17, Chandigarh cafe, filter coffee India" />
+  <meta name="author" content="Nancy's Café Coffee" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.nancyscafe.in/" />
+
+  <!-- ===================== OPEN GRAPH (Social SEO) ===================== -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Nancy's Café | Specialty Coffee Shop in Chandigarh, India" />
+  <meta property="og:description" content="Hand-roasted single-origin coffee and fresh Indian snacks in the heart of Chandigarh. Visit us at Sector 17." />
+  <meta property="og:url" content="https://www.nancyscafe.in/" />
+  <meta property="og:image" content="https://www.nancyscafe.in/images/cafe-hero.jpg" />
+  <meta property="og:locale" content="en_IN" />
+
+  <!-- ===================== TWITTER CARD ===================== -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Nancy's Café | Specialty Coffee Chandigarh" />
+  <meta name="twitter:description" content="Cozy café at Sector 17, Chandigarh. Single-origin coffee, masala chai, and fresh Indian snacks every day." />
+
+  <!-- ===================== SCHEMA.ORG STRUCTURED DATA ===================== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Nancy's Café",
+    "description": "Specialty coffee shop in Chandigarh, India serving hand-roasted single-origin coffee and fresh Indian snacks.",
+    "url": "https://www.nancyscafe.in",
+    "telephone": "+91-172-555-0192",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "SCO 45, Sector 17C",
+      "addressLocality": "Chandigarh",
+      "addressRegion": "Chandigarh",
+      "postalCode": "160017",
+      "addressCountry": "IN"
+    },
+    "openingHours": ["Mo-Fr 07:00-18:00", "Sa-Su 08:00-17:00"],
+    "servesCuisine": "Coffee, Pastries",
+    "priceRange": "$$",
+    "image": "https://www.nancyscafe.in/images/cafe-hero.jpg"
+  }
+  </script>
+
+  <style>
+    /* ===== TOKENS ===== */
+    :root {
+      --bg:        #0F0D0B;
+      --surface:   #1A1713;
+      --card:      #231F1A;
+      --ember:     #E8622A;
+      --ember-dim: #9E3E14;
+      --cream:     #F2EAD8;
+      --muted:     #8A8070;
+      --white:     #FDFAF5;
+
+      --display: 'Georgia', 'Times New Roman', serif;
+      --body:    'Helvetica Neue', Arial, sans-serif;
+
+      --r: 6px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--cream);
+      font-family: var(--body);
+      font-size: 16px;
+      line-height: 1.65;
+    }
+
+    img { display: block; max-width: 100%; }
+    a   { color: inherit; text-decoration: none; }
+
+    /* ===== NAV ===== */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(15,13,11,0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid #2A2520;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 5vw;
+      height: 60px;
+    }
+
+    .nav-logo {
+      font-family: var(--display);
+      font-size: 1.2rem;
+      letter-spacing: 0.04em;
+      color: var(--white);
+    }
+
+    .nav-logo span { color: var(--ember); }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+      font-size: 0.85rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover { color: var(--cream); }
+
+    /* ===== HERO ===== */
+    .hero {
+      min-height: 92vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 0 5vw;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Ambient ember glow — the signature element */
+    .hero::before {
+      content: '';
+      position: absolute;
+      bottom: -120px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 700px;
+      height: 700px;
+      background: radial-gradient(ellipse, rgba(232,98,42,0.18) 0%, transparent 70%);
+      pointer-events: none;
+      animation: pulse 5s ease-in-out infinite alternate;
+    }
+
+    @keyframes pulse {
+      from { opacity: 0.6; transform: translateX(-50%) scale(1); }
+      to   { opacity: 1;   transform: translateX(-50%) scale(1.1); }
+    }
+
+    .hero-eyebrow {
+      font-size: 0.75rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--ember);
+      margin-bottom: 1.4rem;
+    }
+
+    .hero h1 {
+      font-family: var(--display);
+      font-size: clamp(3rem, 8vw, 7rem);
+      font-weight: 400;
+      line-height: 1.05;
+      color: var(--white);
+      max-width: 800px;
+      margin-bottom: 1.8rem;
+    }
+
+    .hero h1 em {
+      font-style: italic;
+      color: var(--ember);
+    }
+
+    .hero-sub {
+      font-size: 1.1rem;
+      color: var(--muted);
+      max-width: 480px;
+      margin-bottom: 2.5rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.8rem 2rem;
+      border-radius: var(--r);
+      font-size: 0.85rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .btn-primary {
+      background: var(--ember);
+      color: var(--white);
+    }
+
+    .btn-primary:hover { background: #d4541e; }
+
+    .btn-ghost {
+      border: 1px solid #3A332C;
+      color: var(--muted);
+      margin-left: 1rem;
+    }
+
+    .btn-ghost:hover { border-color: var(--muted); color: var(--cream); }
+
+    /* ===== SECTION SHARED ===== */
+    section { padding: 100px 5vw; }
+
+    .section-label {
+      font-size: 0.72rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--ember);
+      margin-bottom: 1rem;
+    }
+
+    h2 {
+      font-family: var(--display);
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      font-weight: 400;
+      color: var(--white);
+      line-height: 1.15;
+      margin-bottom: 1.2rem;
+    }
+
+    .lead {
+      font-size: 1.05rem;
+      color: var(--muted);
+      max-width: 560px;
+      margin-bottom: 3rem;
+    }
+
+    /* ===== ABOUT ===== */
+    #about { background: var(--surface); }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+
+    .about-stats {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+      margin-top: 2.5rem;
+    }
+
+    .stat {
+      background: var(--card);
+      border: 1px solid #2E2820;
+      border-radius: var(--r);
+      padding: 1.5rem;
+    }
+
+    .stat-num {
+      font-family: var(--display);
+      font-size: 2.4rem;
+      color: var(--ember);
+      line-height: 1;
+      margin-bottom: 0.3rem;
+    }
+
+    .stat-label {
+      font-size: 0.8rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    .about-visual {
+      background: var(--card);
+      border: 1px solid #2E2820;
+      border-radius: 12px;
+      height: 400px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 6rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .about-visual::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 40% 60%, rgba(232,98,42,0.12), transparent 70%);
+    }
+
+    /* ===== MENU ===== */
+    #menu { background: var(--bg); }
+
+    .menu-tabs {
+      display: flex;
+      gap: 0.5rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .tab {
+      padding: 0.5rem 1.2rem;
+      border-radius: 100px;
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      cursor: pointer;
+      border: 1px solid #2E2820;
+      background: transparent;
+      color: var(--muted);
+      transition: all 0.2s;
+    }
+
+    .tab.active, .tab:hover {
+      background: var(--ember);
+      border-color: var(--ember);
+      color: var(--white);
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .menu-card {
+      background: var(--card);
+      border: 1px solid #2A2520;
+      border-radius: 10px;
+      padding: 1.5rem;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+
+    .menu-card:hover {
+      border-color: var(--ember-dim);
+      transform: translateY(-3px);
+    }
+
+    .menu-icon { font-size: 2rem; margin-bottom: 0.8rem; }
+
+    .menu-name {
+      font-family: var(--display);
+      font-size: 1.15rem;
+      color: var(--white);
+      margin-bottom: 0.4rem;
+    }
+
+    .menu-desc {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 1rem;
+      line-height: 1.5;
+    }
+
+    .menu-price {
+      font-size: 0.85rem;
+      color: var(--ember);
+      font-weight: 600;
+    }
+
+    /* ===== PROCESS ===== */
+    #craft { background: var(--surface); }
+
+    .process-steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 2rem;
+      margin-top: 1rem;
+    }
+
+    .step {
+      position: relative;
+      padding-top: 1rem;
+    }
+
+    .step-bar {
+      height: 2px;
+      background: #2A2520;
+      margin-bottom: 1.5rem;
+      position: relative;
+    }
+
+    .step-bar::before {
+      content: '';
+      position: absolute;
+      left: 0; top: 0;
+      height: 100%;
+      width: 40%;
+      background: var(--ember);
+    }
+
+    .step h3 {
+      font-family: var(--display);
+      font-size: 1.1rem;
+      color: var(--white);
+      margin-bottom: 0.5rem;
+    }
+
+    .step p { font-size: 0.9rem; color: var(--muted); }
+
+    /* ===== VISIT ===== */
+    #visit { background: var(--bg); }
+
+    .visit-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: start;
+    }
+
+    .info-block { margin-bottom: 2rem; }
+
+    .info-block h3 {
+      font-size: 0.72rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--ember);
+      margin-bottom: 0.6rem;
+    }
+
+    .info-block p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      line-height: 1.8;
+    }
+
+    .map-placeholder {
+      background: var(--card);
+      border: 1px solid #2A2520;
+      border-radius: 12px;
+      height: 360px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .map-placeholder .map-icon { font-size: 3rem; }
+
+    /* ===== REVIEWS ===== */
+    #reviews { background: var(--surface); }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .review-card {
+      background: var(--card);
+      border: 1px solid #2A2520;
+      border-radius: 10px;
+      padding: 1.75rem;
+    }
+
+    .stars { color: var(--ember); margin-bottom: 0.75rem; font-size: 0.9rem; }
+
+    .review-text {
+      font-size: 0.95rem;
+      color: var(--cream);
+      line-height: 1.65;
+      margin-bottom: 1.25rem;
+      font-style: italic;
+    }
+
+    .reviewer {
+      font-size: 0.8rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: var(--surface);
+      border-top: 1px solid #2A2520;
+      padding: 3rem 5vw;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .footer-logo {
+      font-family: var(--display);
+      font-size: 1.1rem;
+      color: var(--white);
+    }
+
+    .footer-logo span { color: var(--ember); }
+
+    footer p {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 1.5rem;
+      list-style: none;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .footer-links a:hover { color: var(--cream); }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 768px) {
+      .about-grid,
+      .visit-grid { grid-template-columns: 1fr; }
+      .about-visual { height: 260px; }
+      .nav-links { display: none; }
+      footer { flex-direction: column; text-align: center; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero::before { animation: none; }
+      * { transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <nav aria-label="Main navigation">
+    <div class="nav-logo">Nancy's Café</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#craft">Our Craft</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#visit">Visit</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <header class="hero" role="banner">
+    <p class="hero-eyebrow">Sector 17 · Chandigarh, India</p>
+    <h1>Coffee worth<br /><em>slowing down</em><br />for.</h1>
+    <p class="hero-sub">Hand-roasted single-origin beans, filter coffee brewed with care, and fresh Indian snacks made every morning before sunrise.</p>
+    <div>
+      <a href="#menu" class="btn btn-primary">See the Menu</a>
+      <a href="#visit" class="btn btn-ghost">Find Us</a>
+    </div>
+  </header>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" aria-labelledby="about-heading">
+    <div class="about-grid">
+      <div>
+        <p class="section-label">Our Story</p>
+        <h2 id="about-heading">Born from a decade of obsession.</h2>
+        <p class="lead">Nancy's Café opened in 2016 with one simple belief: great coffee is an act of care, not convenience. Every bean we source is traceable to a single farm. Every cup is pulled by a trained barista who treats each shot like a small experiment worth getting right.</p>
+        <p style="color: var(--muted); font-size: 0.95rem; line-height: 1.8;">We partner directly with farmers in Coorg, Chikmagalur, and Wayanad — India's finest coffee-growing regions. We pay above fair-trade prices and visit estates annually. When you sip a cup here, you're tasting the hills of the Western Ghats.</p>
+        <div class="about-stats">
+          <div class="stat">
+            <div class="stat-num">3</div>
+            <div class="stat-label">Indian Estates</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">8+</div>
+            <div class="stat-label">Years Open</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">340+</div>
+            <div class="stat-label">Google Reviews</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">4.9★</div>
+            <div class="stat-label">Average Rating</div>
+          </div>
+        </div>
+      </div>
+      <div class="about-visual" aria-hidden="true">☕</div>
+    </div>
+  </section>
+
+  <!-- ===== MENU ===== -->
+  <section id="menu" aria-labelledby="menu-heading">
+    <p class="section-label">What We Serve</p>
+    <h2 id="menu-heading">A menu built around the bean.</h2>
+    <p class="lead">Every drink starts with our house blend — a rotating single-origin roast from India's finest estates, dialed in fresh each morning.</p>
+
+    <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+      <button class="tab active" role="tab" aria-selected="true">Espresso</button>
+      <button class="tab" role="tab" aria-selected="false">Cold Brew</button>
+      <button class="tab" role="tab" aria-selected="false">Pastries</button>
+    </div>
+
+    <div class="menu-grid" role="tabpanel">
+
+      <article class="menu-card">
+        <div class="menu-icon">☕</div>
+        <h3 class="menu-name">South Indian Filter Coffee</h3>
+        <p class="menu-desc">Traditional decoction brewed in a brass filter, served with hot frothy milk in a classic davara-tumbler set. Strong, bold, and aromatic.</p>
+        <span class="menu-price">₹120</span>
+      </article>
+
+      <article class="menu-card">
+        <div class="menu-icon">🌿</div>
+        <h3 class="menu-name">Masala Chai Latte</h3>
+        <p class="menu-desc">Our house-spiced chai with ginger, cardamom, cinnamon, and clove — blended with steamed milk. Comfort in a cup.</p>
+        <span class="menu-price">₹110</span>
+      </article>
+
+      <article class="menu-card">
+        <div class="menu-icon">🧊</div>
+        <h3 class="menu-name">Cold Brew Coffee</h3>
+        <p class="menu-desc">18-hour cold-steeped using Coorg Arabica beans. Smooth, low-acid, and served over ice. No sugar needed.</p>
+        <span class="menu-price">₹180</span>
+      </article>
+
+      <article class="menu-card">
+        <div class="menu-icon">🍵</div>
+        <h3 class="menu-name">Kashmiri Kahwa</h3>
+        <p class="menu-desc">Saffron, green cardamom, cinnamon, and almonds brewed with Kashmiri green tea. Delicate, warming, and deeply aromatic.</p>
+        <span class="menu-price">₹150</span>
+      </article>
+
+      <article class="menu-card">
+        <div class="menu-icon">🥛</div>
+        <h3 class="menu-name">Chikmagalur Pour Over</h3>
+        <p class="menu-desc">Single-origin Robusta from Karnataka's hill estates. Earthy, full-bodied with a dark chocolate finish. Best black.</p>
+        <span class="menu-price">₹200</span>
+      </article>
+
+      <article class="menu-card">
+        <div class="menu-icon">🍂</div>
+        <h3 class="menu-name">Turmeric Haldi Coffee</h3>
+        <p class="menu-desc">Espresso with golden turmeric, black pepper, and oat milk. A warming Indian twist on the classic latte.</p>
+        <span class="menu-price">₹160</span>
+      </article>
+
+    </div>
+
+    <!-- FOOD SECTION -->
+    <div style="margin-top: 3rem;">
+      <p class="section-label" style="margin-bottom: 1rem;">Snacks & Bites</p>
+      <div class="menu-grid">
+
+        <article class="menu-card">
+          <div class="menu-icon">🥪</div>
+          <h3 class="menu-name">Bombay Sandwich</h3>
+          <p class="menu-desc">Toasted white bread layered with spiced potato, beetroot, cucumber, green chutney, and cheese. A Mumbai classic.</p>
+          <span class="menu-price">₹130</span>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-icon">🧇</div>
+          <h3 class="menu-name">Masala Oats Uttapam</h3>
+          <p class="menu-desc">Thick savory pancake made with oats, topped with onion, tomato, green chilli, and fresh coriander.</p>
+          <span class="menu-price">₹150</span>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-icon">🥐</div>
+          <h3 class="menu-name">Khari Biscuit & Chai</h3>
+          <p class="menu-desc">Flaky puff pastry khari served with a pot of masala chai. The ultimate dipping ritual.</p>
+          <span class="menu-price">₹90</span>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-icon">🍞</div>
+          <h3 class="menu-name">Aloo Tikki Toast</h3>
+          <p class="menu-desc">Crispy spiced potato patty on toasted sourdough with mint chutney and tamarind drizzle.</p>
+          <span class="menu-price">₹160</span>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CRAFT ===== -->
+  <section id="craft" aria-labelledby="craft-heading">
+    <p class="section-label">How We Work</p>
+    <h2 id="craft-heading">Four steps to a better cup.</h2>
+    <p class="lead">We control every stage from sourcing to serving — because the difference shows up in the cup.</p>
+
+    <div class="process-steps">
+      <div class="step">
+        <div class="step-bar"></div>
+        <h3>Direct Sourcing</h3>
+        <p>We visit estates in Coorg, Chikmagalur, and Wayanad personally, pay above market rates, and build long-term relationships with growers — not middlemen.</p>
+      </div>
+      <div class="step">
+        <div class="step-bar"></div>
+        <h3>Small-Batch Roasting</h3>
+        <p>Roasted weekly in our in-house drum roaster. Every batch is cupped and logged before it reaches the bar.</p>
+      </div>
+      <div class="step">
+        <div class="step-bar"></div>
+        <h3>Daily Calibration</h3>
+        <p>Grind size and extraction time are dialed in every morning. What tastes right in summer may not in winter.</p>
+      </div>
+      <div class="step">
+        <div class="step-bar"></div>
+        <h3>Trained Baristas</h3>
+        <p>Every team member completes a 3-week training program before they pull their first shot for a customer.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== REVIEWS ===== -->
+  <section id="reviews" aria-labelledby="reviews-heading">
+    <p class="section-label">What People Say</p>
+    <h2 id="reviews-heading">Regulars don't lie.</h2>
+
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <p class="review-text">Best filter coffee I've had outside of Chennai. The masala chai latte is next-level. I come here every single morning before work.</p>
+        <p class="reviewer">— Priya S., Chandigarh resident</p>
+      </div>
+      <div class="review-card">
+        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <p class="review-text">The Chikmagalur pour over genuinely surprised me — smooth and rich with a chocolate finish. Staff explained the whole process. Loved it.</p>
+        <p class="reviewer">— Arjun M., visited from Delhi</p>
+      </div>
+      <div class="review-card">
+        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <p class="review-text">Came for the cold brew and stayed three hours. The Bombay sandwich and cold brew combo is unbeatable. Wifi is great, vibe is perfect for working.</p>
+        <p class="reviewer">— Neha R., remote worker</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== VISIT ===== -->
+  <section id="visit" aria-labelledby="visit-heading">
+    <p class="section-label">Come Say Hi</p>
+    <h2 id="visit-heading">Find us at Sector 17.</h2>
+
+    <div class="visit-grid">
+      <div>
+        <div class="info-block">
+          <h3>Address</h3>
+          <p>SCO 45, Sector 17C<br />Chandigarh, 160017</p>
+        </div>
+        <div class="info-block">
+          <h3>Hours</h3>
+          <p>
+            Monday – Friday: 8:00 AM – 9:00 PM<br />
+            Saturday – Sunday: 9:00 AM – 10:00 PM
+          </p>
+        </div>
+        <div class="info-block">
+          <h3>Contact</h3>
+          <p>
+            Phone: +91 172 555 0192<br />
+            Email: hello@nancyscafe.in
+          </p>
+        </div>
+        <div class="info-block">
+          <h3>Parking & Getting Here</h3>
+          <p>Free parking in the Sector 17 plaza lot. Easily accessible by auto-rickshaw and city bus. Pet-friendly outdoor seating available.</p>
+        </div>
+        <a href="tel:+911725550192" class="btn btn-primary">Call Us</a>
+      </div>
+
+      <div class="map-placeholder" aria-label="Map placeholder showing location at Sector 17C, Chandigarh">
+        <div class="map-icon">📍</div>
+        <p>SCO 45, Sector 17C, Chandigarh</p>
+        <a href="https://maps.google.com" target="_blank" rel="noopener" class="btn btn-ghost">Open in Maps</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-logo">Nancy's Café</div>
+    <p>© 2026 Nancy's Café Coffee · Chandigarh, India</p>
+    <ul class="footer-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#visit">Visit</a></li>
+    </ul>
+  </footer>
+
+</body>
+</html>
